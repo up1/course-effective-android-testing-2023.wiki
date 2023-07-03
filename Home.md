@@ -18,5 +18,5 @@
     * UI test without device (Robolectric) 
     * Unit test
   * Code coverage (Unit test + Android test)
-  * External testing with Appium
+  * External testing with [Appium](https://github.com/up1/course-appium-robotframework)
   * Continuous Testing
