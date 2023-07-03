@@ -1,0 +1,1 @@
+# Code coverage with Android + Jacoco
