@@ -6,7 +6,7 @@
   * Android test
     * Instrumentation test(Non-UI and UI)
     * UI testing with Espresso
-* [Code coverage](Code coverage)
+* [Code coverage](https://github.com/up1/course-effective-android-testing-2023/wiki/Code-coverage)
 * Record Espresso Test
 
 ## Day 2
