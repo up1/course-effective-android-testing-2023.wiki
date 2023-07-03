@@ -4,7 +4,7 @@
 * Introduction to Android Testing
   * Unit test
   * Android test
-    * Instrumentation test(Nom-UI and UI)
+    * Instrumentation test(Non-UI and UI)
     * UI testing with Espresso
 * [Code coverage](Code coverage)
 * Record Espresso Test
