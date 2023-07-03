@@ -6,7 +6,7 @@
   * Android test
     * Instrumentation test(Nom-UI and UI)
     * UI testing with Espresso
-* Code coverage with jacoco
+* [Code coverage with jacoco](Code coverage with jacoco)
 * Record Espresso Test
 
 ## Day 2
