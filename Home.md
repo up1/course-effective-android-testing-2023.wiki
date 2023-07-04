@@ -10,7 +10,7 @@
 * Record Espresso Test
 
 ## Day 2
-  * Workshop with Application
+  * [Workshop with Application](https://github.com/up1/workshop-android-testing-202307)
     * Testable Structure
       * MVP (Model-View-Presenter)
     * Instrumentation test with Espresso
