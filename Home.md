@@ -19,4 +19,5 @@
     * Unit test
   * Code coverage (Unit test + Android test)
   * External testing with [Appium](https://github.com/up1/course-appium-robotframework)
+    * [Hello with Appium](https://github.com/up1/course-effective-android-testing-2023/wiki/Working-with-Appium)
   * Continuous Testing
